@@ -44,6 +44,31 @@ $args['api_signature'] = $this->_sign($args);
         }
 ```
 
+#### args
+```php
+// Add required api_* arguments
+        private function _args($args) {
+            $args['api_nonce'] = str_pad(mt_rand(0, 99999999), 8, STR_PAD_LEFT);
+            $args['api_timestamp'] = time();
+
+            $args['api_key'] = $this->_key;
+
+            if (!array_key_exists('api_format', $args)) {
+                // Use the serialised PHP format,
+                // otherwise use format specified in the call() args.
+                $args['api_format'] = 'php';
+            }
+
+            // Add API kit version
+            $args['api_kit'] = 'php-' . $this->_version;
+
+            // Sign the array of arguments
+            $args['api_signature'] = $this->_sign($args);
+						PC::debug( $args, 'args' );
+            return $args;
+        }
+```
+
 ![image](https://cloud.githubusercontent.com/assets/12876929/15870493/13745a9e-2cb6-11e6-9b9e-ca85728fd7f5.png)
 
 - **Signature Base String:** `[api_key]&[api_nonce]&[api_timestamp]&[args]`
