@@ -1,4 +1,4 @@
-https://developer.jwplayer.com/jw-platform/reference/v1/authentication.html
+
 
 All four following API authentication parameters MUST be always present in the API call:
   - `api_key`
@@ -43,3 +43,7 @@ $args['api_signature'] = $this->_sign($args);
             return $signature;
         }
 ```
+
+### Reference:
+
+- https://developer.jwplayer.com/jw-platform/reference/v1/authentication.html
