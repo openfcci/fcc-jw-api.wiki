@@ -44,7 +44,7 @@ $args['api_signature'] = $this->_sign($args);
         }
 ```
 
-![image](https://cloud.githubusercontent.com/assets/12876929/15870462/ff2e760a-2cb5-11e6-8fa0-0f4b40dff307.png)
+![image](https://cloud.githubusercontent.com/assets/12876929/15870493/13745a9e-2cb6-11e6-9b9e-ca85728fd7f5.png)
 
 ### Reference:
 
