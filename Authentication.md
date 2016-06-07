@@ -46,6 +46,10 @@ $args['api_signature'] = $this->_sign($args);
 
 ![image](https://cloud.githubusercontent.com/assets/12876929/15870493/13745a9e-2cb6-11e6-9b9e-ca85728fd7f5.png)
 
+- **Signature Base String:** `[api_key]&[api_nonce]&[api_timestamp]&[args]`
+  - **Example:** `api_key=XOqEAfxj&api_nonce=31508765&api_timestamp=1465325066&result_limit=1`
+  - `$signature = sha1($sbs . $secret);`
+
 ### Reference:
 
 - https://developer.jwplayer.com/jw-platform/reference/v1/authentication.html
