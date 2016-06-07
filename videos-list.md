@@ -1,6 +1,6 @@
 - https://developer.jwplayer.com/jw-platform/reference/v1/methods/videos/list.html
 
-**Example: result_limit = 1**
+**Example:** result_limit = 1
 ```
 Array
 (
